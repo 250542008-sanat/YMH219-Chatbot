@@ -44,7 +44,12 @@ git clone https://github.com/250542008-sanat/YMH219-Chatbot.git
 
 ## Ekran Görüntüleri
 
-*(Uygulama çalıştırıldıktan sonra en az 2 ekran görüntüsü eklenecektir.)*
+<img width="1470" height="956" alt="Ekran Resmi 2026-12-17 10 30 02" src="https://github.com/user-attachments/assets/fb4d8646-0b9e-472c-84fe-1121a3b37cf1" />
+
+<img width="1470" height="956" alt="Ekran Resmi 2026-12-17 10 30 14" src="https://github.com/user-attachments/assets/d36ea290-bd97-459e-809e-f97ba9f62201" />
+
+<img width="1470" height="956" alt="Ekran Resmi 2026-12-17 10 30 43" src="https://github.com/user-attachments/assets/103111a7-e4b2-4740-b852-1df47a13bd46" />
+
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
